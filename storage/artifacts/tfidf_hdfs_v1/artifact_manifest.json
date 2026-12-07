@@ -1,0 +1,10 @@
+{
+  "files": {
+    "feature_names.json": "460e11231df224539f17b1d68c3ac5a7c310e6ab5a87843253427e958f0bb3b7",
+    "metadata.json": "6216aae14660d3cdf8bb13f47235528e0b4fc83251b48c4b8de82b43c9a15a69",
+    "source_line_numbers.npy": "dc198769eddc5f35fb328fb22d6ef54450ea37d36253f2c6e556e9958c778dbd",
+    "tfidf_matrix.npz": "c6c9499556dcde5de97c665a704b1b2548e9df9bc0f61b965e8086309475dbbc",
+    "vectorizer.joblib": "89ff70bd162cec42bb5e5ca446d06902ee196868e755a3b45789724950f7c538",
+    "vocabulary.json": "c20cc19e76782eab27012d2ba149363967bdb143e61d558e13a3a064db967bda"
+  }
+}

@@ -1,0 +1,76 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# Node and frontend builds
+node_modules/
+**/node_modules/
+frontend/dist/
+frontend/coverage/
+*.tsbuildinfo
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Dataset inputs and generated data/artifacts
+Data/raw/
+Data/processed/
+
+# Keep production TF-IDF inference artifacts
+storage/artifacts/*
+!storage/artifacts/.gitkeep
+!storage/artifacts/tfidf_hdfs_v1/
+storage/artifacts/tfidf_hdfs_v1/*
+!storage/artifacts/tfidf_hdfs_v1/artifact_manifest.json
+!storage/artifacts/tfidf_hdfs_v1/feature_names.json
+!storage/artifacts/tfidf_hdfs_v1/metadata.json
+!storage/artifacts/tfidf_hdfs_v1/source_line_numbers.npy
+!storage/artifacts/tfidf_hdfs_v1/tfidf_matrix.npz
+!storage/artifacts/tfidf_hdfs_v1/vectorizer.joblib
+!storage/artifacts/tfidf_hdfs_v1/vocabulary.json
+
+# Processed datasets stay outside Git
+storage/processed/*
+!storage/processed/.gitkeep
+
+# Reports
+storage/reports/*
+!storage/reports/.gitkeep
+
+
+# Local database files
+storage/database/*.db
+storage/database/*.db-*
+storage/database/*.sqlite
+storage/database/*.sqlite-*
+storage/database/*.sqlite3
+storage/database/*.sqlite3-*

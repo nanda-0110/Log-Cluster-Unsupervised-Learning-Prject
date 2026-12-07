@@ -1,0 +1,67 @@
+{
+  "artifact_format_version": 1,
+  "configuration": {
+    "analyzer": "word",
+    "binary": false,
+    "dtype": "float32",
+    "input": "content",
+    "lowercase": false,
+    "max_df": 1.0,
+    "max_features": null,
+    "min_df": 2,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "norm": "l2",
+    "preprocessor": null,
+    "smooth_idf": true,
+    "stop_words": null,
+    "strip_accents": null,
+    "sublinear_tf": false,
+    "token_pattern": null,
+    "tokenizer": "log_cluster.features.tokenization.tokenize_normalized_message",
+    "use_idf": true
+  },
+  "dataset": {
+    "empty_message_count": 0,
+    "path": "C:\\Users\\nanda\\Desktop\\Log - Cluster\\storage\\processed\\hdfs_v1\\final\\processed_dataset.jsonl",
+    "random_seed": 42,
+    "record_count": 300000,
+    "sample_record_count": 300000,
+    "sample_sha256": "a70f15f42bc91cc82c2d530421795ec60d6058659c3dd9f82fead823863ac624",
+    "sampling_algorithm": "Algorithm R",
+    "schema_version": "hdfs_v1_features_v1",
+    "sha256": "d5e6e7e8bcee85631a9a183b6b2d18ea4e62eec3ea784da6ac46dacdfbe1cb3f",
+    "source_line_numbers_sha256": "fa79741135d4b25e2c10b0cb139ea4a7e535950b483e1a436559f75056554b1e"
+  },
+  "feature_names_sha256": "39fc3f1a1348f51bc6c1316c88517c7d16f97824fa0bc15c77caf59742ad346f",
+  "feature_order": "TfidfVectorizer feature index order",
+  "fit_scope": "Fitted once on all 300,000 ordered records in the validated HDFS v1 initial sample; future batches must use transform().",
+  "matrix": {
+    "columns": 14068,
+    "compressed_matrix_size_bytes": 1695187,
+    "csr_storage_size_bytes": 42150916,
+    "density": 0.0012128859823713391,
+    "dtype": "float32",
+    "fit_seconds": 7.06119,
+    "format": "scipy_csr",
+    "nonzero_elements": 5118864,
+    "rows": 300000,
+    "sha256": "62304957f4390da8d4e439bb30df01cc3a40d7fd6d6b46e5d64f77cb55a6b85e",
+    "sparsity_percent": 99.87871140176287
+  },
+  "runtime": {
+    "numpy": "2.5.5",
+    "python": "3.12.10",
+    "scikit_learn": "1.9.1",
+    "scipy": "1.18.1"
+  },
+  "source_line_numbers_array_sha256": "ac825b4302eae2f351a10b4ca3b46308e10fcf703e85cac3496ebd8fc10ac11c",
+  "tokenizer": {
+    "name": "tokenize_normalized_message",
+    "version": "hdfs_v1_tokenizer_v1"
+  },
+  "vocabulary_sha256": "39fc3f1a1348f51bc6c1316c88517c7d16f97824fa0bc15c77caf59742ad346f",
+  "vocabulary_size": 14068
+}
